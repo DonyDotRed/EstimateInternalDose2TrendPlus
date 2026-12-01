@@ -1,0 +1,252 @@
+{
+  "tables": 24,
+  "nuclides": 157,
+  "tableRows": {
+    "nuclides": 157,
+    "dose_coefficients": 647,
+    "bioassay_z": 977,
+    "systemic": 2268,
+    "models": 93,
+    "absorption": 298,
+    "gases": 20,
+    "hrtm": 23,
+    "hatm": 9,
+    "wound": 16,
+    "organs": 31,
+    "submersion": 11,
+    "skin_beta": 68,
+    "limits": 7,
+    "references": 28,
+    "texts_element": 45,
+    "texts_nuclide": 10,
+    "quantities": 15,
+    "sf_defaults": 10,
+    "decay_chains": 7,
+    "progeny_rules": 28,
+    "u_mixtures": 5,
+    "organ_h50": 0,
+    "rad_split": 0
+  },
+  "rows": [
+    {
+      "n": "Cs-137",
+      "route": "inh",
+      "mode": "acute",
+      "comp": 65,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 1.9141344065332078e-9,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "Cs-137",
+      "route": "inh",
+      "mode": "chronic",
+      "comp": 65,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 1.8408236046596471e-9,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "I-131",
+      "route": "ing",
+      "mode": "acute",
+      "comp": 33,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 6.958889020580727e-11,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "I-131",
+      "route": "ing",
+      "mode": "chronic",
+      "comp": 33,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 6.95900004288319e-11,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "Co-60",
+      "route": "inh",
+      "mode": "acute",
+      "comp": 57,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 4.668330166879286e-10,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "Co-60",
+      "route": "inh",
+      "mode": "chronic",
+      "comp": 57,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 4.4805648080625815e-10,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "Pu-239",
+      "route": "wound",
+      "mode": "acute",
+      "comp": 39,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 2.5770874323427506e-10,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "Pu-239",
+      "route": "wound",
+      "mode": "chronic",
+      "comp": 39,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 2.467714921294828e-10,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "Sr-90",
+      "route": "inj",
+      "mode": "acute",
+      "comp": 29,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 1.365267898734146e-10,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "Sr-90",
+      "route": "inj",
+      "mode": "chronic",
+      "comp": 29,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 1.3149858979488727e-10,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "H-3",
+      "route": "ing",
+      "mode": "acute",
+      "comp": 25,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 4.7931385527277826e-9,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "H-3",
+      "route": "ing",
+      "mode": "chronic",
+      "comp": 25,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 4.568284861505845e-9,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "U-238",
+      "route": "inh",
+      "mode": "acute",
+      "comp": 56,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 1.1330725246949669e-10,
+      "minQ": 0,
+      "pass": true
+    },
+    {
+      "n": "U-238",
+      "route": "inh",
+      "mode": "chronic",
+      "comp": 56,
+      "referenceDelta": 0,
+      "unityDelta": 0,
+      "balanceError": 1.082395284512927e-10,
+      "minQ": 0,
+      "pass": true
+    }
+  ],
+  "chronicShortFinite": true,
+  "fits": [
+    {
+      "title": "예제 1 · Cs-137 흡입 (전신계측·소변)",
+      "ok": true,
+      "reference": true,
+      "x": [
+        83827.09975905847
+      ],
+      "original": [
+        83827.09975905847
+      ],
+      "delta": 0
+    },
+    {
+      "title": "예제 2 · Pu-239/Am-241 흡입 (Am-241 폐 계측·Pu 소변)",
+      "ok": true,
+      "reference": true,
+      "x": [
+        1038.8113662341352
+      ],
+      "original": [
+        1038.8113662341352
+      ],
+      "delta": 0
+    },
+    {
+      "title": "예제 3 · I-131 2회 흡입 (갑상선 계측)",
+      "ok": true,
+      "reference": true,
+      "x": [
+        5781.221727432261,
+        2623.3576823877183
+      ],
+      "original": [
+        5781.221727432261,
+        2623.3576823877183
+      ],
+      "delta": 0
+    },
+    {
+      "title": "예제 4 · 천연우라늄 만성 흡입 (소변 우라늄 질량)",
+      "ok": true,
+      "reference": true,
+      "x": [
+        0.0044488659942860005
+      ],
+      "original": [
+        0.0044488659942860005
+      ],
+      "delta": 0
+    },
+    {
+      "title": "예제 5 · Co-60 상처 (상처 부위·전신 계측)",
+      "ok": true,
+      "reference": true,
+      "x": [
+        33047.309218980365
+      ],
+      "original": [
+        33047.309218980365
+      ],
+      "delta": 0
+    }
+  ],
+  "totalMs": 1681
+}
